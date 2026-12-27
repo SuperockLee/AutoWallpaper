@@ -8,8 +8,6 @@
 | --- | --- | --- |
 | <img src="docs/screenshots/change.jpg" width="240"> | <img src="docs/screenshots/albums.jpg" width="240"> | <img src="docs/screenshots/settings.jpg" width="240"> |
 
-<img src="docs/screenshots/home.jpg" width="240">
-
 ## 下载安装
 
 到 [Releases](../../releases) 下载最新的 `自动换壁纸-v*.apk`，装到手机即可（Android 8.0 以上）。
