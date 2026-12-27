@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#E89A5C</color>
+    <color name="brand_primary_dark">#D2762A</color>
+    <color name="brand_secondary">#3DD9BE</color>
+    <color name="brand_tertiary">#FFC46B</color>
+
+    <color name="surface_light">#121318</color>
+    <color name="surface_dark">#121318</color>
+    <color name="card_light">#1C1D24</color>
+    <color name="card_dark">#1C1D24</color>
+
+    <color name="text_primary_light">#F2F3F8</color>
+    <color name="text_secondary_light">#A6AAB8</color>
+    <color name="text_primary_dark">#F2F3F8</color>
+    <color name="text_secondary_dark">#A6AAB8</color>
+
+    <color name="stroke_light">#2A2C36</color>
+    <color name="stroke_dark">#2A2C36</color>
+
+    <color name="status_ok">#3DD9A0</color>
+    <color name="status_idle">#7A7F91</color>
+
+    <!-- 深色下的压平药丸：淡淡的白玻璃，配上浅色文字才读得出来 -->
+    <color name="flat_fill">#1FFFFFFF</color>
+    <color name="flat_fill_soft">#1AFFFFFF</color>
+    <color name="flat_ripple">#33FFFFFF</color>
+</resources>

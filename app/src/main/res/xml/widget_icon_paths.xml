@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path
+        name="widget_icon"
+        path="widget_icon/" />
+    <!-- 相册选来的图先复制到这里，再交给系统裁剪界面读写 -->
+    <cache-path
+        name="crop_tmp"
+        path="crop/" />
+</paths>

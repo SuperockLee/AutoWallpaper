@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.AutoWallpaper" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">@color/brand_primary</item>
+        <item name="colorOnPrimaryContainer">#FFFFFF</item>
+        <item name="colorSecondary">@color/brand_secondary</item>
+        <item name="colorTertiary">@color/brand_tertiary</item>
+        <item name="android:colorBackground">@color/surface_light</item>
+        <item name="colorSurface">@color/card_light</item>
+        <item name="colorOnSurface">@color/text_primary_light</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary_light</item>
+        <item name="colorOutline">@color/stroke_light</item>
+        <item name="colorOutlineVariant">@color/stroke_light</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="materialCardViewStyle">@style/Widget.AutoWallpaper.Card</item>
+    </style>
+
+    <style name="Widget.AutoWallpaper.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">@color/stroke_light</item>
+        <item name="cardBackgroundColor">@color/card_light</item>
+        <item name="contentPadding">20dp</item>
+    </style>
+
+    <style name="TextAppearance.AutoWallpaper.Section" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">@color/text_primary_light</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="TextAppearance.AutoWallpaper.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/text_secondary_light</item>
+        <item name="android:textSize">13.5sp</item>
+        <item name="android:lineSpacingExtra">3dp</item>
+    </style>
+
+    <style name="TextAppearance.AutoWallpaper.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textColor">@color/text_secondary_light</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <!-- 统一压平：无阴影、无浮起动画、无描边、圆角适中 -->
+    <style name="Widget.AutoWallpaper.PrimaryButton" parent="Widget.Material3.Button">
+        <item name="android:textSize">15.5sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:paddingTop">15dp</item>
+        <item name="android:paddingBottom">15dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="elevation">0dp</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="rippleColor">#33FFFFFF</item>
+    </style>
+
+    <style name="Widget.AutoWallpaper.QuietButton" parent="Widget.Material3.Button">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_primary_light</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:minHeight">46dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="elevation">0dp</item>
+        <item name="backgroundTint">@color/flat_fill</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="rippleColor">@color/flat_ripple</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">@color/stroke_light</item>
+    </style>
+
+    <!-- 相册页底部那一排：磨砂半透明药丸，压平、无阴影 -->
+    <style name="Widget.AutoWallpaper.BarButton" parent="Widget.Material3.Button">
+        <item name="android:textSize">13.5sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary_light</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">46dp</item>
+        <item name="android:paddingStart">4dp</item>
+        <item name="android:paddingEnd">4dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="elevation">0dp</item>
+        <item name="backgroundTint">@color/flat_fill</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="rippleColor">@color/flat_ripple</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <!-- 同样的压平药丸，跟相册页那三个用同一个底色 -->
+    <style name="Widget.AutoWallpaper.FlatPill" parent="Widget.Material3.Button">
+        <item name="android:textSize">13.5sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary_light</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:minHeight">46dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="elevation">0dp</item>
+        <item name="backgroundTint">@color/flat_fill</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="rippleColor">@color/flat_ripple</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">@color/stroke_light</item>
+    </style>
+
+    <style name="Widget.AutoWallpaper.FilterChip" parent="Widget.Material3.Chip.Filter">
+        <item name="android:textSize">13sp</item>
+        <item name="chipMinHeight">38dp</item>
+        <item name="chipCornerRadius">14dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="chipStrokeWidth">0dp</item>
+    </style>
+    <style name="TextAppearance.AutoWallpaper.Tab" parent="TextAppearance.Material3.TitleSmall">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+</resources>

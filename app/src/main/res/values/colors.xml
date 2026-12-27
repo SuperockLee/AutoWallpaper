@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#D2762A</color>
+    <color name="brand_primary_dark">#EFA76B</color>
+    <color name="brand_secondary">#00A88F</color>
+    <color name="brand_tertiary">#F2A03D</color>
+
+    <color name="surface_light">#FBFAFF</color>
+    <color name="surface_dark">#121318</color>
+    <color name="card_light">#FFFFFF</color>
+    <color name="card_dark">#1C1D24</color>
+
+    <color name="text_primary_light">#16181F</color>
+    <color name="text_secondary_light">#5E6272</color>
+    <color name="text_primary_dark">#F2F3F8</color>
+    <color name="text_secondary_dark">#A6AAB8</color>
+
+    <color name="stroke_light">#E4E6F0</color>
+    <color name="stroke_dark">#2A2C36</color>
+
+    <color name="status_ok">#0FA36B</color>
+    <color name="status_idle">#8A8FA3</color>
+
+    <!-- 压平风格：磨砂白底（原相册页三颗按钮的颜色），去掉“立体”阴影（四颗按钮统一用这一个颜色） -->
+    <color name="flat_fill">#EBFFFFFF</color>
+    <color name="flat_fill_soft">#0D16181F</color>
+    <color name="flat_ripple">#1F16181F</color>
+    <color name="flat_stroke">#14000000</color>
+
+    <!-- 单选/勾选按钮：选中橙色，未选中灰色 -->
+    <color name="select_orange">#D2762A</color>
+    <color name="select_normal">#9AA0B0</color>
+</resources>

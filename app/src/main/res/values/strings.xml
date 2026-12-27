@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">自动换壁纸</string>
+
+    <string name="tab_change">更改</string>
+    <string name="tab_albums">相册</string>
+    <string name="tab_settings">设置</string>
+
+    <string name="preview_none">还没有换过壁纸</string>
+    <string name="preview_caption">最后设置图片（%1$s）</string>
+    <string name="time_just_now">刚刚</string>
+    <string name="time_minutes_ago">%1$d 分钟前</string>
+    <string name="time_hours_ago">%1$d 小时前</string>
+    <string name="time_days_ago">%1$d 天前</string>
+
+    <string name="auto_title">自动更换壁纸</string>
+    <string name="auto_desc">按下面的间隔，从当前时段的相册里轮换</string>
+    <string name="interval_hint">间隔</string>
+    <string name="unit_minutes">分钟</string>
+    <string name="unit_hours">小时</string>
+    <string name="unit_days">天</string>
+    <string name="min_interval_note">系统对后台任务有 15 分钟下限，填更小也会按 15 分钟走</string>
+
+    <string name="unlock_title">解锁时更换</string>
+    <string name="unlock_desc">每次解锁手机换一张（常驻通知，比较费电）</string>
+    <string name="unlock_on">已开启：每次解锁换一张</string>
+    <string name="unlock_off">已关闭解锁更换</string>
+    <string name="unlock_channel_name">解锁时更换</string>
+    <string name="unlock_channel_desc">用来接收解锁事件，通知不响也不弹</string>
+    <string name="unlock_notify_title">解锁时更换已开启</string>
+    <string name="unlock_notify_text">每次解锁手机换一张壁纸</string>
+    <string name="unlock_notify_stop">关闭</string>
+
+    <string name="next_title">下次更换</string>
+    <string name="next_unknown">还没开始</string>
+    <string name="next_in">还有 %1$s</string>
+    <string name="next_at">%1$s · 每天</string>
+
+    <string name="change_now">立刻换一张</string>
+    <string name="stats">已换 %1$d 次</string>
+
+    <string name="album_add">添加相册</string>
+    <string name="set_wallpaper">设置壁纸</string>
+    <string name="set_wallpaper_failed">打不开系统的设置壁纸页面</string>
+    <string name="pin_widget">放到桌面</string>
+    <string name="pin_widget_hint">点“添加”就放到桌面，放好后点它一下就换壁纸</string>
+    <string name="pin_widget_unsupported">这台手机不支持一键放到桌面，去桌面长按空白处 → 小组件里添加</string>
+    <string name="pin_widget_started">已经放到桌面上了，点它一下就能换壁纸</string>
+    <string name="pin_widget_already">桌面上已经有一个了，把它亮出来 10 秒</string>
+    <string name="pin_widget_guide_title">没放上去，手动加一下</string>
+    <string name="pin_widget_guide_body">这台手机的桌面没接住“一键添加”，按下面三步手动放：\n\n1. 回到桌面，长按空白处\n2. 点“服务卡片”（有的机型叫“小组件”），往下找到“自动换壁纸”\n3. 按住“换一张”拖到桌面上\n\n放上去它会先亮 10 秒让你看清位置，之后变成全透明——那个看不见的格子就是换壁纸的按钮，点一下就换。</string>
+    <string name="pin_widget_guide_ok">知道了</string>
+    <string name="album_empty">还没有相册\n点右下角“添加相册”，选一个装满图片的文件夹</string>
+    <string name="album_meta">%1$d 张 · %2$s</string>
+    <string name="album_bar_label">%1$s (%2$d图片)</string>
+    <string name="album_toggle">启用或停用这本相册</string>
+    <string name="album_scanning">正在扫描…（图多时要几秒）</string>
+    <string name="album_added">已添加“%1$s”，共 %2$d 张</string>
+    <string name="album_scan_failed">这个文件夹读不了，请重新授权一次</string>
+    <string name="album_rename_title">重命名相册</string>
+    <string name="album_name_hint">名称</string>
+    <string name="album_window_hint">只在这个时段内使用这本相册；开始和结束相同表示全天</string>
+    <string name="hour_start">开始</string>
+    <string name="hour_end">结束</string>
+    <string name="album_action_delete">删除</string>
+    <string name="album_action_rename">重命名</string>
+    <string name="album_delete">删除</string>
+    <string name="album_delete_confirm">删除这本相册“%1$s”？\n只是从 App 的相册列表里去掉它，不会删除手机里的任何图片。</string>
+    <string name="album_deleted">已删除（手机里的图片还在）</string>
+
+    <string name="need_album">先去“相册”页添加一个文件夹</string>
+    <string name="no_image">相册里没有图片，试试重新扫描</string>
+    <string name="changed">已更换壁纸</string>
+    <string name="failed">更换失败：%1$s</string>
+    <string name="running_on">开始自动更换</string>
+    <string name="running_off">已暂停</string>
+
+    <string name="battery_btn">忽略电池优化</string>
+    <string name="autostart_btn">打开自启动设置</string>
+    <string name="battery_ok">已经在忽略电池优化列表中</string>
+    <string name="battery_fail">请到系统设置里手动允许后台运行</string>
+
+    <string name="crop_title">图片位置</string>
+    <string name="crop_fill">填满</string>
+    <string name="crop_fill_desc">铺满屏幕，多出来的裁掉</string>
+    <string name="crop_fit">完整</string>
+    <string name="crop_fit_desc">整张显示，留黑边</string>
+
+    <string name="size_title">图片大小</string>
+    <string name="size_display">按屏幕</string>
+    <string name="size_display_desc">和屏幕分辨率一致，最省内存</string>
+    <string name="size_launcher">按桌面</string>
+    <string name="size_launcher_desc">正方形大图，左右滑动更加完整</string>
+
+    <string name="rescan_title">自动重新扫描</string>
+    <string name="rescan_desc">定时检查相册里有没有新图</string>
+    <string name="rescan_every">每</string>
+    <string name="rescan_unit">小时</string>
+    <string name="rescan_off">关掉后只在打开 App 时检查</string>
+
+    <string name="shuffle_title">随机顺序</string>
+    <string name="shuffle_desc">随机挑图，一轮之内不重复</string>
+
+    <string name="keepalive_btn">一起放行（电池优化 + 自启动）</string>
+    <string name="keepalive_prompt_title">让换壁纸更准时</string>
+    <string name="keepalive_prompt_body">安卓会限制后台应用，偶尔会晚换几分钟。放行下面两项就稳了：\n\n1. 电池优化——点“一键放行”，系统会弹一次“允许后台运行”，点允许即可。\n\n2. 自启动——接着会跳到三星的「电池 → 后台控制」页，在那里把本应用的「自动运行」打开就行（这一项厂商没给接口，只能你自己点一下；不开也基本能自启，开了更保险）。</string>
+    <string name="keepalive_prompt_ok">一键放行</string>
+    <string name="keepalive_prompt_later">以后再说</string>
+
+    <string name="keepalive_title">让它稳定运行</string>    <string name="keepalive_desc">系统会限制后台应用，放开这两项换得更准时</string>
+    <string name="battery_hint">允许后台运行</string>
+
+    <string name="live_title">换图不闪</string>
+    <string name="live_desc">系统换壁纸时会把壁纸那一层重画一遍，屏幕会黑一下。开启后由本应用自己画桌面壁纸，换图是淡入，完全不会黑；锁屏那张照样跟着换。</string>
+    <string name="live_btn">去开启（设为动态壁纸）</string>
+    <string name="live_on">已开启 · 换图不闪</string>
+    <string name="live_off">未开启 · 换图会黑一下</string>
+    <string name="live_desc_on">桌面壁纸由本应用自己画，换图淡入不闪。想改回来就在系统「壁纸和风格」里换回静态壁纸。</string>
+    <string name="live_desc_off">系统换壁纸时会把壁纸那一层重画一遍，屏幕会黑半秒左右。开启后由本应用自己画桌面壁纸，换图是淡入，完全不会黑；锁屏那张照样跟着换。</string>
+    <string name="live_pick_title">自动换壁纸</string>
+    <string name="live_pick_desc">由本应用自己画壁纸，换图淡入不闪</string>
+
+    <string name="help_show">使用说明</string>
+    <string name="help_title">使用说明</string>
+    <string name="help_body">1. 先在“相册”页点右下角“添加相册”，选一个装满图片的文件夹（比如 白天 一本、晚上 一本）。\n\n2. 给每个相册设个生效时段：白天设 06:00-18:00，晚上设 18:00-06:00，到点会自动换用对应那本。开始和结束设成一样就是全天。\n\n3. 回到“更改”页，设置间隔（分钟/小时/天），打开“自动更换壁纸”。\n\n4. “解锁时更换”靠一条常驻通知接收解锁事件（系统强制要求有这条通知，不响也不弹），觉得费电就在“更改”页把它关掉。\n\n5. 想更准更稳：点“设置”页的“一起放行（电池优化 + 自启动）”，把本应用放开。\n\n说明：系统后台任务有 15 分钟下限，实际触发会比设定晚几分钟，属正常。图片位置选“填满”最像原生壁纸；“完整”会把整张图缩进屏幕，边上会留黑边。</string>
+    <string name="about">自动换壁纸 v2.14\n只读取你授权的文件夹，不访问其他照片。</string>
+
+    <string name="back">返回</string>
+    <string name="photo_item">图片</string>
+    <string name="album_detail_empty">这个相册里还没有图片</string>
+    <string name="album_detail_count">%1$d 张</string>
+
+    <string name="dialog_ok">知道了</string>
+    <string name="cancel">取消</string>
+    <string name="save">保存</string>
+    <string name="widget_title">桌面小组件</string>
+    <string name="widget_desc">桌面上长按空白处 → 小组件 → 选“换一张”，添加时挑个图标（也能用你自己相册里的图片）；放到桌面后点一下就换壁纸。</string>
+    <string name="widget_icon_btn">换小组件图标</string>
+    <string name="widget_name">换一张</string>
+    <string name="widget_tip">给小组件挑个图标，点“添加到桌面”；放好后点它一下就换壁纸</string>
+    <string name="widget_pick_title">给小组件选个图标</string>
+    <string name="widget_pick_ok">添加到桌面</string>
+    <string name="widget_pick_cancel">取消</string>
+    <string name="widget_use_my_image">用我自己的图片</string>
+    <string name="widget_edit_my_image">编辑</string>
+    <string name="widget_changed">已换好，看看桌面</string>
+    <string name="widget_need_album">先去“相册”页加一本相册，才能换壁纸</string>
+    <string name="widget_failed">这次没换成，打开 App 看一下相册</string>
+</resources>
+
+
+
+
+
+
