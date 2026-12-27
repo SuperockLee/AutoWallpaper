@@ -4,12 +4,6 @@
 
 全部逻辑都在手机本地跑，不联网、不上传任何图片。
 
-| 更改 | 相册 | 设置 |
-| --- | --- | --- |
-| <img src="docs/screenshots/change.jpg" width="240"> | <img src="docs/screenshots/albums.jpg" width="240"> | <img src="docs/screenshots/settings.jpg" width="240"> |
-
-<img src="docs/screenshots/home.jpg" width="240">
-
 ## 下载安装
 
 到 [Releases](../../releases) 下载最新的 `AutoWallpaper-v*.apk`，装到手机即可（Android 8.0 以上）。
