@@ -210,6 +210,10 @@ class ChangeFragment : Fragment(R.layout.fragment_change) {
                 changeNowButton?.isEnabled = true
                 // 换成功了不吭声；失败了才提示一句，免得以为点了没反应
                 result.onFailure { toast(getString(R.string.failed, it.message ?: "未知错误")) }
+                // 当前时段那本没图、临时借了别的相册：说一句，免得以为是按时间走错了
+                Rotation.borrowedFrom?.let { name ->
+                    if (result.isSuccess) toast(getString(R.string.borrowed_album, name))
+                }
                 if (reportResult) {
                     result.onSuccess { toast(getString(R.string.changed)) }
                 }

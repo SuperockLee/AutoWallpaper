@@ -36,6 +36,15 @@ class IndexStore(context: Context) {
         }.getOrNull()?.takeIf { it.isNotBlank() }
     }
 
+    /**
+     * 这份清单的“指纹”：文件大小 + 最后修改时间。
+     * 图一有增删清单就会被重写，指纹跟着变，用来判断混着换的那副牌还作不作数。
+     */
+    fun stamp(albumId: String): String {
+        val f = fileOf(albumId)
+        return if (!f.exists()) "0" else f.length().toString() + "-" + f.lastModified()
+    }
+
     fun delete(albumId: String) {
         runCatching { fileOf(albumId).delete() }
     }

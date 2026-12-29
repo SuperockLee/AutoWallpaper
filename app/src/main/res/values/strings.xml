@@ -123,7 +123,7 @@
     <string name="help_show">使用说明</string>
     <string name="help_title">使用说明</string>
     <string name="help_body">1. 先在“相册”页点右下角“添加相册”，选一个装满图片的文件夹（比如 白天 一本、晚上 一本）。\n\n2. 给每个相册设个生效时段：白天设 06:00-18:00，晚上设 18:00-06:00，到点会自动换用对应那本。开始和结束设成一样就是全天。\n\n3. 回到“更改”页，设置间隔（分钟/小时/天），打开“自动更换壁纸”。\n\n4. “解锁时更换”靠一条常驻通知接收解锁事件（系统强制要求有这条通知，不响也不弹），觉得费电就在“更改”页把它关掉。\n\n5. 想更准更稳：点“设置”页的“一起放行（电池优化 + 自启动）”，把本应用放开。\n\n说明：系统后台任务有 15 分钟下限，实际触发会比设定晚几分钟，属正常。图片位置选“填满”最像原生壁纸；“完整”会把整张图缩进屏幕，边上会留黑边。</string>
-    <string name="about">自动换壁纸 v2.14\n只读取你授权的文件夹，不访问其他照片。</string>
+    <string name="about">自动换壁纸 v2.15\n只读取你授权的文件夹，不访问其他照片。</string>
 
     <string name="back">返回</string>
     <string name="photo_item">图片</string>
@@ -146,6 +146,7 @@
     <string name="widget_changed">已换好，看看桌面</string>
     <string name="widget_need_album">先去“相册”页加一本相册，才能换壁纸</string>
     <string name="widget_failed">这次没换成，打开 App 看一下相册</string>
+    <string name="borrowed_album">「%1$s」这本暂时换不了，先用了别的相册的图</string>
 </resources>
 
 

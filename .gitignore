@@ -23,3 +23,5 @@ _tmp/
 # 开发过程中的临时截图（README 用的图在 docs/screenshots 里）
 /*.png
 /*.jpg
+
+.git-credentials
