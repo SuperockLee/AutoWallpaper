@@ -10,7 +10,7 @@
 
 ## 下载安装
 
-到 [Releases](../../releases) 下载最新的 `自动换壁纸-v*.apk`，装到手机即可（Android 8.0 以上）。
+到 [Releases](../../releases) 下载最新的 `AutoWallpaper-v*.apk`，装到手机即可（Android 8.0 以上）。
 
 ## 功能
 
